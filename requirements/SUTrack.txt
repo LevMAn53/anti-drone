@@ -1,0 +1,7 @@
+torch==2.10.0+cu128
+torchvision==0.25.0+cu128
+opencv-python-headless==4.13.0.92
+numpy==2.0.2
+easydict==1.13
+huggingface_hub==1.11.0
+tqdm==4.67.3
