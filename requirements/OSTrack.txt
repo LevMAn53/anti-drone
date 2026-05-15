@@ -1,4 +1,6 @@
-opencv-python-headless>=4.8
+torch==2.10.0+cu128
+torchvision==0.25.0+cu128
+opencv-python-headless==4.13.0.92
 yacs>=0.1.8
 easydict>=1.10
 tensorboardX>=2.6
